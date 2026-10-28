@@ -1,0 +1,8 @@
+# Keep generated build output out of Git.
+build-wiiu/
+build/
+dist/
+*.o
+*.rpx
+*.wuhb
+.DS_Store

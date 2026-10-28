@@ -1,0 +1,10 @@
+#version 450
+layout(location=0) in vec4 vColor;
+layout(location=0) out vec4 fragColor;
+/**
+ * @brief Paint each pixel with the color supplied by the triangle corners.
+ * The GPU automatically blends corner colors between vertices, giving us the sky gradient without extra texture lookups.
+ */
+void main() {
+    fragColor = vec4(vColor.rgb, 1.0);
+}
